@@ -1,0 +1,10 @@
+name: ara5026
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Editorial Illustration Organizer — editorial illustration organizer with cards, collections, records and shared responsibilities (ARA 5026, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5026:
+    main: src/main.cr
